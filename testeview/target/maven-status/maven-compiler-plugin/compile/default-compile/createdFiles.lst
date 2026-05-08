@@ -1,0 +1,9 @@
+br\ufes\testeview\presenter\IncluirContatoPresenter$2.class
+br\ufes\testeview\presenter\IncluirContatoPresenter.class
+br\ufes\testeview\view\IncluirContatoView.class
+br\ufes\testeview\Principal.class
+br\ufes\testeview\view\IIncluirContatoView.class
+br\ufes\testeview\model\Contato.class
+br\ufes\testeview\presenter\IncluirContatoPresenter$1.class
+br\ufes\testeview\repository\ContatoRepository.class
+br\ufes\testeview\repository\IContratoRepository.class
